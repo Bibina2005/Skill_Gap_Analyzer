@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+    <html>
+        <head>
+            <title>history</title>
+            <link rel="stylesheet"
+            href="C:\Users\bibin\Desktop\shecan\skill_gap_analzer\static">
+
+        </head>
+        <body>
+            <h1>
+                analyze history
+            </h1>
+
+            <table border="1">
+                <tr>
+                    <th>ID</th>
+                    <th>Role</th>
+                    <th>Score</th>
+                </tr>
+                {% for row in data %}
+                <tr>
+                <td>{{row[0]}}</td>
+                <td>{{row[1]}}</td>
+                <td>{{row[2]}}</td>
+                </tr>
+                {% endfor %}
+            </table>
+        </body>
+    </html>

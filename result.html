@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>result</title>
+          <link rel="stylesheet"
+       href="{{ url_for('static',filename='style.css') }}">
+    </head>
+
+
+    
+       
+
+
+    <body>
+        <h1>
+            analyze result
+        </h1>
+        <h2>
+            role: {{role}}
+        </h2>
+
+        <h2>readiness score:{{score}}%</h2>
+
+         <p>{{ prsent }}</p>
+         <p>{{ missing }}</p>
+
+        <h3>Skills found</h3>
+
+        <ul>
+            {% for skill in present %}
+            <li>{{ skill }}</li>
+            {% endfor %}
+        </ul>
+
+        <h3>missing skills</h3>
+        <ul>
+            {% for skill in missing %}
+            <li>{{ skill }}</li>
+            {% endfor %}
+        </ul>
+
+        <h3>learning roadmap</h3>
+        <ol>
+            {% for step in roadmap %}
+            <li>{{ step }}</li>
+            {% endfor %}
+        </ol>
+
+
+        
+
+        <a href="/">analyze another resume</a>
+
+        
+    </body>
+
+</html>

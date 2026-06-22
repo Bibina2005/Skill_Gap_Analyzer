@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>skill gap analyser</title>
+
+        <link rel="stylesheet"
+        href="{{ url_for('static',filename='style.css') }}">
+
+    </head>
+    <body>
+
+        <div class="container">
+
+       
+        <h1>skill gap analyser</h1>
+        <form action="{{ url_for('analyze') }}" method="POST" enctype="multipart/form-data">
+            <input type="file" name="resume" required>
+          
+            <select name="role">
+                <option>software engineer</option>
+                <option>data analyst</option>
+                <option>AI/ML engineer</option>
+            </select>
+
+
+
+          
+            <button type="submit">
+                analyze resume
+            </button>
+
+            </form>
+            <br>
+            <a href="{{ url_for('history') }}">History</a>
+            
+            
+   </div>
+    </body>
+</html>
