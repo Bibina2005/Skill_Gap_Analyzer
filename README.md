@@ -108,6 +108,19 @@ pip install -r requirements.txt
 
 python app.py
 
+## Screenshots
+
+## Dashboard Page
+<img width="1855" height="1020" alt="1" src="https://github.com/user-attachments/assets/004436e6-5fda-45a9-bb8d-da00ae31fab7" />
+
+## Resume Analysis Page
+<img width="1877" height="1822" alt="2" src="https://github.com/user-attachments/assets/ec564ab7-a820-4448-be87-69c0e1488fb0" />
+
+## History Page
+<img width="1904" height="909" alt="3" src="https://github.com/user-attachments/assets/0e30e6a3-aff3-4f78-9ca7-b2734297ee29" />
+
+## Roadmap Page
+<img width="1896" height="900" alt="4" src="https://github.com/user-attachments/assets/cf22dd0f-3380-402b-9063-a82154cbc82a" />
 
 
 
